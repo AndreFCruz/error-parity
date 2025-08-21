@@ -1,8 +1,8 @@
 # error-parity    <!-- omit in toc -->
 
-![Tests status](https://github.com/socialfoundations/error-parity/actions/workflows/python-tests.yml/badge.svg)
-![PyPI status](https://github.com/socialfoundations/error-parity/actions/workflows/python-publish.yml/badge.svg)
-![Documentation status](https://github.com/socialfoundations/error-parity/actions/workflows/python-docs.yml/badge.svg)
+[![Tests status](https://github.com/AndreFCruz/error-parity/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/AndreFCruz/error-parity/actions/workflows/python-tests.yml)
+[![PyPI publish](https://github.com/AndreFCruz/error-parity/actions/workflows/python-publish.yml/badge.svg?branch=main)](https://github.com/AndreFCruz/error-parity/actions/workflows/python-publish.yml)
+[![Documentation status](https://github.com/AndreFCruz/error-parity/actions/workflows/python-docs.yml/badge.svg?branch=main)](https://github.com/AndreFCruz/error-parity/actions/workflows/python-docs.yml)
 ![PyPI version](https://badgen.net/pypi/v/error-parity)
 ![OSI license](https://badgen.net/pypi/license/error-parity)
 ![Python compatibility](https://badgen.net/pypi/python/error-parity)

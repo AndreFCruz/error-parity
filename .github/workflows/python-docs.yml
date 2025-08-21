@@ -6,6 +6,8 @@ on:
       - main
       - docs
 
+  workflow_dispatch:
+
 permissions:
   contents: write
 
