@@ -6,10 +6,16 @@
 Welcome to error-parity's documentation!
 ========================================
 
-The :code:`error-parity` package allows you to easily achieve error-rate 
-fairness between societal groups.
-It's compatible with any score-based predictor, and can map out all of its 
-attainable fairness-accuracy trade-offs.
+The :code:`error-parity` package enables fast postprocessing of any
+score-based predictor to achieve error-rate fairness across societal groups,
+mapping out attainable accuracy–fairness trade-offs.
+
+Note on upstream
+----------------
+
+This documentation tracks a maintained fork of the upstream repository at
+`socialfoundations/error-parity <https://github.com/socialfoundations/error-parity>`_.
+Functionality and APIs follow the upstream closely.
 
 Full code available on the `GitHub repository`_, 
 including various `jupyter notebook examples`_ .
@@ -20,8 +26,11 @@ Check out the following sub-pages:
    :maxdepth: 1
 
    Readme file <readme>
-   API reference <modules>
+   Installation <installation>
+   Getting started <getting_started>
+   Fairness constraints <fairness_constraints>
    Example notebooks <notebooks>
+   API reference <modules>
 
 
 Citing
