@@ -14,6 +14,8 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, edited, review_requested]  # run tests on all PRs
 
+  workflow_dispatch:
+
 jobs:
   build:
 
